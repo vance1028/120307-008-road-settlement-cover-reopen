@@ -1,0 +1,147 @@
+{
+  "patches": [
+    {
+      "id": "P1",
+      "lanes": [
+        "L1"
+      ],
+      "datum": "A"
+    },
+    {
+      "id": "P2",
+      "lanes": [
+        "L1",
+        "L2"
+      ],
+      "datum": "B"
+    },
+    {
+      "id": "P3",
+      "lanes": [
+        "L3"
+      ],
+      "datum": "C"
+    }
+  ],
+  "gauges": [
+    {
+      "id": "s1",
+      "unit": "old",
+      "datum": "A",
+      "lanes": [
+        "L1"
+      ],
+      "load": "light",
+      "level": [
+        0,
+        2
+      ],
+      "at": 6
+    },
+    {
+      "id": "s2",
+      "unit": "new",
+      "datum": "B",
+      "lanes": [
+        "L2"
+      ],
+      "load": "heavy",
+      "level": [
+        2,
+        5
+      ],
+      "at": 12
+    },
+    {
+      "id": "s3",
+      "unit": "old",
+      "datum": "A",
+      "lanes": [
+        "L1"
+      ],
+      "load": "light",
+      "level": [
+        1,
+        2
+      ],
+      "at": 10
+    }
+  ],
+  "references": [
+    {
+      "id": "x1",
+      "datum": "A",
+      "kind": "moved",
+      "at": 9,
+      "affected": [
+        "L1"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "load": "light",
+      "max": 3
+    },
+    {
+      "load": "heavy",
+      "max": 4
+    }
+  ],
+  "traffic": [
+    {
+      "id": "ro1",
+      "kind": "issued",
+      "lanesOpen": [
+        "L1"
+      ],
+      "load": "light",
+      "at": 8
+    },
+    {
+      "id": "ro2",
+      "kind": "remove-request",
+      "lanesOpen": [
+        "L2"
+      ],
+      "at": 11
+    },
+    {
+      "id": "ro3",
+      "kind": "closed",
+      "lanesOpen": [
+        "L3"
+      ],
+      "at": 10
+    }
+  ],
+  "approaches": [
+    {
+      "from": "north",
+      "to": "L1",
+      "needsDivider": "D1"
+    },
+    {
+      "from": "north",
+      "to": "L2",
+      "needsDivider": "D1"
+    },
+    {
+      "from": "west",
+      "to": "L3",
+      "needsDivider": "D3"
+    }
+  ],
+  "dividers": [
+    {
+      "id": "D1",
+      "kind": "awaiting",
+      "at": 12
+    },
+    {
+      "id": "D3",
+      "kind": "divider-checked",
+      "at": 13
+    }
+  ]
+}
